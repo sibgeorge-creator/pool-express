@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "r1_actions",
+  "version": "1.3",
+  "description": "One-click access to Sherlock dashboards and Deployment History for r1 pools.",
+  "permissions": ["contextMenus"],
+  "host_permissions": [
+    "https://concierge.vip.ebay.com/*",
+    "https://console.sherlock.io/*"
+  ],
+"background": {
+    "service_worker": "background.js"
+  }
+}
